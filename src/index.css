@@ -1,6 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
 @import 'tailwindcss';
 
+@theme {
+  --breakpoint-lg: 56rem;
+  --breakpoint-xl: 60rem;
+  --color-navy: #17243a;
+  --color-orange: #f5a623;
+  --color-canvas: #f7f8fa;
+  --color-muted: #596579;
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Poppins', sans-serif;
+}
+
 @layer base {
+  body { @apply bg-canvas text-navy font-sans; }
+  h1, h2, h3 { @apply font-display; }
+  button:not(:disabled) { cursor: pointer; }
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
